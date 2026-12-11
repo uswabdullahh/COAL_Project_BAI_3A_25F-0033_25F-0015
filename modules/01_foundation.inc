@@ -259,8 +259,8 @@ s_title:      db 'SUPER MARIO', 0
 s_engine:     db 'E N G I N E', 0
 s_start:      db 'START GAME', 0
 s_exit:       db 'EXIT', 0
-s_team1:      db 'Group: 25F-0779(Sana Sheikh)', 0
-s_team2:      db '25F-0530(Nadia Farid)', 0
+s_team1:      db 'Group: 25F-0033 (uswa abdullah)', 0
+s_team2:      db '25F-0015 (maila mirza)', 0
 s_ctl:        db 'CONTROLS', 0
 s_c1:         db 'Left/Right: Move', 0
 s_c2:         db 'Shift: Run', 0
