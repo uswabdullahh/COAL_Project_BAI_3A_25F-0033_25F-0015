@@ -104,7 +104,7 @@ FRICTION      equ 0010h             ; 0.0625
 MAX_WALK      equ 0180h             ; 1.5
 MAX_RUN       equ 0280h             ; 2.5
 GRAVITY       equ 0040h             ; 0.25
-JUMP_START    equ 0F980h            ; -6.5 (was 0FA80h = -5.5, too low to land on the blocks)
+JUMP_START    equ 0FA80h            ; -5.5 px/frame: jump about 3.8 tiles (Appendix A.5)
 JUMP_CUTOFF   equ 0FE00h            ; -2.0
 MAX_FALL      equ 0400h             ; 4.0
 STOMP_BOUNCE  equ 0FD00h            ; -3.0 (used in module 10)

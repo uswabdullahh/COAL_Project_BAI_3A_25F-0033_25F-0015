@@ -36,7 +36,7 @@ BUILD STEPS
 RUN STEPS (DOSBox v0.74-3 or later)
 1. Start DOSBox.
 2. Run:
-       mount d "D:\coal\project"
+        mount d "D:\coal\project"
        d:
        mario.com
 3. To debug, copy afd.exe into the project folder and run:  afd mario.com
@@ -69,15 +69,13 @@ GAME OVER -> TITLE on Enter.
 EXIT restores the keyboard and timer vectors, returns to text mode, and exits to DOS.
 
 DEBUG KEYS
+T    Toggle test mode: shows the sprite test and colour bar instead of the level
+S    Switch Small / Super (for testing)
 C    Coins set to 99
 K    Clock set to 5 seconds
-S    Switch Small / Super (for testing)
 
 DEVIATIONS FROM THE MANUAL
-- Jump start speed is -6.5 px/frame (0F980h), not -5.5 (0FA80h) as in Appendix A.5.
-  Note: -6.5 gives a jump of about 5.3 tiles, not 3.8 tiles
-  as Section 5.2 requires. Either revert to 0FA80h or keep this entry with a reason.
+None. The jump start speed is -5.5 px/frame (0FA80h), as in Appendix A.5.
 
 BONUS FEATURES
-none
-
+None.

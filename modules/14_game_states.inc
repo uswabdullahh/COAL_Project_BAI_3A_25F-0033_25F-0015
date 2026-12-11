@@ -56,6 +56,11 @@ UpdateKeyPrev:
     pop ax
     ret
 
+; name:    RunState
+; purpose: jump table: call the code of the current game state (gamestate)
+; inputs:  none (uses gamestate)
+; outputs: none
+; changes: none
 RunState:
     push bx
     mov bl, [gamestate]

@@ -291,6 +291,13 @@ ui_end:
 ; inputs:  stack: y of the top of the enemy
 ; outputs: marioy, marioyspeed, onground
 ; changes: none
+; name:    DrawMario
+; purpose: draw Mario at screen x = world x - camera x. The picture depends on
+;          Small / Super, on the ground or in the air, and on running. The top
+;          of the sprite is the feet position minus the height.
+; inputs:  none
+; outputs: none (draws into the frame buffer)
+; changes: none
 DrawMario:
     push ax
     push bx

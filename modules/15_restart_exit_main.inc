@@ -1,3 +1,9 @@
+; name:    ResetLevelState
+; purpose: put Mario, the camera, the clock and the level state back to the
+;          start of a life (Small Mario, HP 1, clock 300, camera 0)
+; inputs:  none
+; outputs: Mario, camera, clock and enemy variables
+; changes: none
 ResetLevelState:
     mov word [mariox], MARIO_START_X
     mov byte [marioxfrac], 0
@@ -24,13 +30,6 @@ ResetLevelState:
     call ResetEnemies
     ret
 
-; name:    DrawMario
-; purpose: draw Mario at screen x = world x - camera x. The picture depends
-;          on Small / Super, on the ground or in the air, and on running.
-;          The top of the sprite is the feet position minus the height.
-; inputs:  none
-; outputs: none
-; changes: none
 ; name:    ResetLevel
 ; purpose: start the level again: map, enemies, mushrooms, clock, camera and
 ;          Mario. Score, coins and lives are kept.
@@ -55,11 +54,13 @@ NewGame:
     call ResetLevel
     ret
 
-; name:    RunState
-; purpose: jump table: call the code of the current game state
-; inputs:  none (uses gamestate)
-; outputs: none
-; changes: none
+; name:    main
+; purpose: program entry after the jump at the top of mario.asm: set up memory,
+;          fonts, level and sprites, switch to mode 13h, install the keyboard and
+;          timer handlers, then run the game loop until the state is EXIT
+; inputs:  none
+; outputs: none (exits to DOS with INT 21h AH=4Ch)
+; changes: all (program exit)
 main:
     call SetupMemory
     jnc memory_ok
